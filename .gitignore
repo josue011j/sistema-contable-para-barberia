@@ -1,18 +1,17 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Python
+__pycache__/
+*.pyc
+*.pyo
 
-# Other files and folders
-.settings/
+# Configuración real (contiene la contraseña de PostgreSQL)
+config.json
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Respaldos locales
+*.backup
+respaldos/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Archivos generados al compilar el instalador
+instalador/build/
+instalador/dist/
+instalador/salida/
+*.spec

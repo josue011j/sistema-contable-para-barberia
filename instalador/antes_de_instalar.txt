@@ -1,0 +1,23 @@
+﻿ANTES DE INSTALAR: lea esta información importante
+====================================================
+
+Barbería Joel guarda la información en PostgreSQL. Por eso, en esta
+computadora debe estar instalado PostgreSQL y su servicio debe estar
+iniciado. El instalador de Barbería Joel NO incluye PostgreSQL.
+
+Pasos recomendados:
+
+1. Instale PostgreSQL (si todavía no está instalado) y anote la contraseña
+   que escribió para el usuario "postgres" y el puerto (normalmente 5432).
+
+2. Continúe con este instalador. Al terminar, deje marcada la opción
+   "Abrir el asistente para configurar la conexión a PostgreSQL" y pulse
+   Finalizar.
+
+3. En el asistente escriba los datos de conexión, pulse "Probar conexión"
+   y luego "Guardar y preparar base de datos". El asistente crea la base
+   de datos "barberia_joel" y las tablas "ingresos" y "gastos".
+
+4. Pulse "Abrir Barbería Joel" o use el acceso directo del escritorio.
+
+Manual completo: README.md (también en el menú Inicio).
